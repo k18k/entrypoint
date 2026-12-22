@@ -49,11 +49,11 @@
     "check": "npm run typecheck && npm run lint && npm run fmt:check"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
-    "oxfmt": "0.73.0",
-    "oxlint": "1.88.0",
-    "tsdown": "0.23.1",
-    "typescript": "7.0.2"
+    "@types/node": "26.6.12",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@hono/node-server": ">=1.13"
